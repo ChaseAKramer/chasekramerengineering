@@ -93,6 +93,17 @@
   .card.feature .drawing figcaption{display:flex;justify-content:space-between;align-items:center;padding:10px 18px 14px;font-size:.9rem}
   .card.feature .drawing figcaption .mono{color:var(--accent-ink)}
   .card.feature .drawing figcaption a{color:var(--accent-ink);font-weight:600;text-decoration:none}
+  .ph{position:relative;overflow:hidden}
+  .ph > img{position:absolute;inset:0}
+  .ph.contain{background:#fff}
+  .ph.contain > img{object-fit:contain;padding:12px}
+  .card.course{grid-column:1/-1}
+  .course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:14px}
+  @media (max-width:720px){.course-grid{grid-template-columns:1fr}}
+  .course-grid figure{margin:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
+  .course-grid img{width:100%;height:190px;object-fit:contain;display:block;background:#f3f3f3}
+  .course-grid figcaption{padding:10px 12px;font-size:.88rem;color:var(--muted)}
+  .course-grid figcaption b{display:block;color:var(--ink);margin-bottom:2px}
   .sep{border:none;border-top:1px solid var(--line);margin:22px 0}
   .team{margin-top:24px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
   .team img{width:100%;display:block}
@@ -240,6 +251,63 @@
           <h3>Ergonomic Workstations &amp; Safety</h3>
           <p>Designed tote stands and ergonomic workstations in SolidWorks as part of a $30,000 safety and fatigue-reduction initiative I led, along with startup, shutdown, changeover, LOTO, and standard work instructions.</p>
           <div class="chips"><span class="chip">SolidWorks</span><span class="chip">Ergonomics</span><span class="chip">Standard work</span></div>
+        </div>
+      </article>
+
+
+      <article class="card">
+        <div class="body">
+          <span class="tag mono">Challenge Manufacturing · 2021 to 2025</span>
+          <h3>Automated Cell Launch &amp; Cycle-Time Analysis</h3>
+          <p>Worked both sides of automated cells: running them in production and helping engineering bring new ones online and make existing ones faster.</p>
+          <dl>
+            <dt>Launch</dt><dd>Supported PPAP on new Rivian weld cells.</dd>
+            <dt>Production</dt><dd>Ran automated SPR weld cells with Corporate Engineering, covering quality and process validation.</dd>
+            <dt>Improve</dt><dd>Analyzed robotic weld-cell cycle-time data to find bottlenecks, presented fixes to engineering leadership, and worked with controls engineers to improve PLC sequences.</dd>
+          </dl>
+          <div class="chips"><span class="chip">PPAP</span><span class="chip">Robotic welding</span><span class="chip">Cycle-time analysis</span><span class="chip">PLC</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="ph contain"><img src="assets/power-supply.jpg" alt="Exploded SolidWorks model of a sheet metal power supply enclosure with fan and connector"></div>
+        <div class="body">
+          <span class="tag mono">Personal project · GRCC</span>
+          <h3>Sheet Metal Power Supply Case</h3>
+          <p>Designed a manufacturable sheet metal enclosure for a power supply, integrating library components including a PABST 512F cooling fan and power connector. Sized and placed ventilation for real airflow around the fan.</p>
+          <div class="chips"><span class="chip">SolidWorks sheet metal</span><span class="chip">DFM</span><span class="chip">Thermal layout</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="ph"><img src="assets/steam-engine.jpg" alt="SolidWorks assembly of a model steam engine"></div>
+        <div class="body">
+          <span class="tag mono">SolidWorks course · GRCC</span>
+          <h3>Elmer Verburg&rsquo;s #43 Model Steam Engine</h3>
+          <p>Modeled every part from the supplied prints, mated them into a full assembly, and built a motion study of the crank, connecting rod, and valve train. Traced a timing problem back to incorrect print dimensions, a lesson in how small errors carry through an assembly.</p>
+          <div class="chips"><span class="chip">Assemblies</span><span class="chip">Motion study</span><span class="chip">Print reading</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="ph"><img src="assets/basement-wall.jpg" alt="Basement bedroom wall during framing and after finishing"></div>
+        <div class="body">
+          <span class="tag mono">Personal project</span>
+          <h3>Basement Bedroom Wall</h3>
+          <p>Framed and finished a 14&prime; &times; 7&prime; non-load-bearing stick-frame wall to create a code-compliant bedroom. Resolved an electrical circuit issue that needed licensed inspection, and adjusted the build sequence for warped lumber.</p>
+          <div class="chips"><span class="chip">Framing</span><span class="chip">Building code</span><span class="chip">Hands-on build</span></div>
+        </div>
+      </article>
+
+      <article class="card course">
+        <div class="body">
+          <span class="tag mono">SolidWorks course · GRCC</span>
+          <h3>Surface &amp; Multibody Modeling</h3>
+          <div class="course-grid">
+            <figure><img src="assets/tube-chair.jpg" alt="Tubular chair frame model"><figcaption><b>.075&Prime; Tube Chair</b>3D-sketched frame path with angled reference planes and thin-feature sweeps, no weldments menu.</figcaption></figure>
+            <figure><img src="assets/baseball.jpg" alt="Baseball model with seam curve"><figcaption><b>Baseball</b>Projected curves onto a revolved sphere, joined them into a composite curve, and swept the seam.</figcaption></figure>
+            <figure><img src="assets/basket.jpg" alt="Woven basket model"><figcaption><b>Woven Basket</b>Patterned thin bodies through an oval body, then used Combine (subtract) to cut the weave.</figcaption></figure>
+          </div>
         </div>
       </article>
 
