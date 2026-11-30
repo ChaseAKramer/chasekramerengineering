@@ -440,5 +440,8 @@
 <footer><div class="wrap">© 2026 Chase Kramer</div></footer>
 
 <script data-goatcounter="https://chasekramer.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.querySelectorAll('a[href="#contact"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById('contact').scrollIntoView({behavior:'instant'});history.replaceState(null,'','#contact');}));
+</script>
 </body>
 </html>
