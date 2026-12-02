@@ -53,6 +53,12 @@
   .tour img{width:100%;display:block}
   .tour.proj{margin-top:14px;max-width:560px}
   .tour figcaption{padding:10px 14px;font-size:.9rem;color:var(--muted)}
+  .grp{color:var(--muted);margin:0 0 14px}
+  .people.three{grid-template-columns:repeat(3,1fr)}
+  @media (max-width:900px){.people.three{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){.people.three{grid-template-columns:1fr}}
+  .roster{display:flex;flex-wrap:wrap;gap:10px}
+  .roster span{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:10px 16px;font-weight:600}
   .people{display:grid;grid-template-columns:1fr 1fr;gap:24px}
   @media (max-width:720px){.people{grid-template-columns:1fr}}
   .person{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:24px}
@@ -162,11 +168,17 @@
 </div></section>
 
 <section><div class="wrap">
-  <div class="sec-head"><span class="mono">05</span><h3 class="title">Leadership</h3></div>
-  <div class="people">
+  <div class="sec-head"><span class="mono">05</span><h3 class="title">Members</h3></div>
+  <h4 class="grp mono">Officers</h4>
+  <div class="people three">
+    <div class="person"><span class="mono">Founder &amp; President</span><h4>Chase Kramer</h4><p>Leads the club and the AEGIS-001 retainer and loader project.</p></div>
+    <div class="person"><span class="mono">Operations Coordinator &amp; Treasurer</span><h4>Christian Alexander</h4><p>Deputy director and chief financial officer. Handles the loader's electrical components.</p></div>
+    <div class="person"><span class="mono">Project Engineer (Technical Lead)</span><h4>Ashton VanderClay</h4><p>Leads technical design review before parts go to print.</p></div>
+    <div class="person"><span class="mono">Documentation Lead (Records Officer)</span><h4>Aidan Lamptey</h4><p>Keeps the club's records and project documentation.</p></div>
     <div class="person"><span class="mono">Faculty Advisor</span><h4>Dr. Brandon Berg</h4><p>Grand Rapids Community College</p></div>
-    <div class="person"><span class="mono">Founder &amp; President</span><h4>Chase Kramer</h4><p>Mechanical and Manufacturing Engineering student at GRCC, transferring to Grand Valley State University for mechanical engineering. Former Team Leader and manufacturing engineering intern at Challenge Manufacturing.</p></div>
   </div>
+  <h4 class="grp mono" style="margin-top:32px">Members</h4>
+  <div class="roster"><span>Angel Dominguez</span><span>Athiei Kuot</span><span>Casey Vanvuuren</span><span>Jacob Yang</span><span>Karina Rodriguez-Valdivia</span></div>
 </div></section>
 
 <section class="join"><div class="wrap">
