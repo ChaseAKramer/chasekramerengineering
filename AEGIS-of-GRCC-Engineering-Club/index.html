@@ -64,6 +64,29 @@
   .join p{max-width:640px;color:#d6d6d6;margin-bottom:24px}
   .btn{display:inline-block;padding:12px 20px;border-radius:4px;text-decoration:none;font-weight:600;background:var(--accent);color:var(--white);margin-right:10px;margin-bottom:10px}
   .btn.ghost{background:transparent;border:1.5px solid var(--accent)}
+  .proj-intro{max-width:720px;font-size:1.05rem;margin-bottom:28px}
+  .gallery{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:16px;margin-bottom:36px}
+  .gallery figure{margin:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;position:relative}
+  .gallery figure:first-child{grid-row:span 2}
+  .gallery img{width:100%;height:100%;object-fit:cover;display:block}
+  .gallery figcaption{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.9);padding:2px 8px;border-radius:3px;color:var(--accent-ink)}
+  @media (max-width:720px){.gallery{grid-template-columns:1fr}.gallery figure:first-child{grid-row:auto}}
+  .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-bottom:36px}
+  @media (max-width:720px){.facts{grid-template-columns:1fr}}
+  .fact{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:20px 22px}
+  .fact .mono{color:var(--accent-ink);display:block;margin-bottom:6px}
+  .fact ul{padding-left:18px}
+  .fact li{margin-bottom:4px}
+  .revs{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--white);margin-bottom:36px}
+  @media (max-width:720px){.revs{grid-template-columns:1fr}}
+  .rev{padding:18px 20px;border-right:1px solid var(--line)}
+  .rev:last-child{border-right:none}
+  .rev b{font-family:Michroma,sans-serif;font-weight:400;font-size:1.2rem;display:block;margin:2px 0 6px}
+  .rev .mono{color:var(--muted)}
+  .drawing{margin:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
+  .drawing img{width:100%;display:block;padding:14px 14px 0}
+  .drawing figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 18px 14px;font-size:.9rem;color:var(--muted)}
+  .drawing figcaption a{color:var(--accent-ink);font-weight:600;text-decoration:none}
   footer{background:var(--ink);color:#777;font-size:.85rem;padding:24px 0 40px}
 </style>
 </head>
@@ -92,20 +115,54 @@
 <section><div class="wrap">
   <div class="sec-head"><span class="mono">02</span><h3 class="title">Projects &amp; visits</h3></div>
   <div class="list">
-    <div class="item"><div class="when mono">Fall 2026</div><div><h4>Drawer slide ball retainer &amp; loader (AEGIS-001)</h4><p>A reverse-engineered, 3D-printed ball retainer for a drawer slide, plus a hopper-fed loader to fill it. Demo planned for December 2026.</p><figure class="tour proj"><img src="../assets/loader-parts.jpg" alt="First 3D-printed components of the AEGIS ball retainer loader, embossed with aegis of grcc 2026"><figcaption>First printed loader components, straight from SolidWorks to the build plate · November 2026</figcaption></figure></div></div>
+    <div class="item"><div class="when mono">Fall 2026</div><div><h4>Drawer slide ball retainer &amp; loader (AEGIS-001)</h4><p>The club's first design project: a reverse-engineered, 3D-printed ball retainer and a hopper-fed machine to load it. <a href="#retainer">See the full project ↓</a></p></div></div>
     <div class="item"><div class="when mono">Oct 2026</div><div><h4>Competition Engineering, Inc. · Marne, MI</h4><p>Tour of a tool and die shop.</p></div></div>
     <div class="item"><div class="when mono">Fall 2026</div><div><h4>Fishbeck · Grand Rapids, MI</h4><p>Visit to an engineering and architecture consulting firm.</p></div></div>
   </div>
 </div></section>
 
+<section id="retainer"><div class="wrap">
+  <div class="sec-head"><span class="mono">03</span><h3 class="title">Featured project: AEGIS-001</h3></div>
+  <p class="mono" style="color:var(--muted);margin-bottom:10px">Drawer slide ball retainer &amp; loader · Oct 2026 to present · Project lead: Chase Kramer</p>
+  <p class="proj-intro">Our first club design project took a real production part from calipers to a released drawing, then turned into a semester-long build: a small automated machine that loads the retainer. Members get hands-on CAD, design review, 3D printing, and electronics experience they can put in their portfolios.</p>
+
+  <div class="gallery">
+    <figure><img src="../assets/ball-retainer.jpg" alt="SolidWorks render of the full loader assembly with dual hoppers, stepper drives, and retainer guide channel"><figcaption class="mono">Loader · SolidWorks assembly</figcaption></figure>
+    <figure><img src="../assets/loader-parts.jpg" alt="First 3D-printed loader components embossed with aegis of grcc 2026"><figcaption class="mono">First printed loader parts</figcaption></figure>
+    <figure><img src="../assets/retainer-print.jpg" alt="3D-printed black PLA ball retainer"><figcaption class="mono">Retainer · printed PLA</figcaption></figure>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><span class="mono">Problem</span><p>A drawer slide's ball retainer holds the bearings that make it glide. Seating 36 Ø4.5 mm balls quickly and reliably is a real design challenge.</p></div>
+    <div class="fact"><span class="mono">Objective</span><p>Build a hopper-fed, stepper-driven loader that seats every ball and keeps them in place until the retainer is assembled.</p></div>
+    <div class="fact"><span class="mono">Design concept</span><p>Rotary wheels on both sides of the retainer press the balls into their pockets. The loaded retainer then slides along a guide wall that holds the balls in, since the part has no spring to retain them.</p></div>
+    <div class="fact"><span class="mono">Team &amp; tools</span><p>Five-member student team. SolidWorks for design, peer design review before printing, 3D-printed parts, and stepper motor electronics. Built with support from the GRCC Maker's Lab.</p></div>
+  </div>
+
+  <h4 style="font-size:1.08rem;margin-bottom:12px">The retainer: AEGIS-001</h4>
+  <p style="max-width:720px;margin-bottom:18px">We measured the original part with calipers, rebuilt it in SolidWorks, and released a fully dimensioned drawing with section details, an end view, and ASME Y14.5 tolerancing for a 3D-printed PLA version that holds 36 Ø4.5 mm chrome steel balls. Each print taught us something, so the design went through three revisions.</p>
+  <div class="revs">
+    <div class="rev"><span class="mono">Rev A · Oct 2026</span><b>Initial release</b><p>Caliper-measured geometry rebuilt in SolidWorks and released to ASME Y14.5.</p></div>
+    <div class="rev"><span class="mono">Rev B</span><b>Retention</b><p>Added retention hooks and increased wall thickness after the first print.</p></div>
+    <div class="rev"><span class="mono">Rev C</span><b>Bearing rests</b><p>Replaced the hooks with semi-circle bearing rests for a cleaner, more printable hold.</p></div>
+  </div>
+
+  <figure class="drawing" style="margin-bottom:36px"><a href="../assets/AEGIS-001-Ball-Retainer.pdf" target="_blank" rel="noopener"><img src="../assets/retainer-drawing.png" alt="AEGIS-001 ball retainer production drawing, Rev C"></a><figcaption><span class="mono">Drawing AEGIS-001 · Rev C</span><a href="../assets/AEGIS-001-Ball-Retainer.pdf" target="_blank" rel="noopener">Open full PDF →</a></figcaption></figure>
+
+  <div class="facts">
+    <div class="fact"><span class="mono">Status</span><p>Full mechanism modeled in SolidWorks and reviewed. Parts are printing and moving into assembly, with a working demo in December 2026.</p></div>
+    <div class="fact"><span class="mono">Next steps</span><ul><li>Build and test fill rate and reliability</li><li>Iterate on the wheel and guide geometry</li><li>Publish a technical write-up with demo results</li></ul></div>
+  </div>
+</div></section>
+
 <section><div class="wrap">
-  <div class="sec-head"><span class="mono">03</span><h3 class="title">On the floor</h3></div>
+  <div class="sec-head"><span class="mono">04</span><h3 class="title">On the floor</h3></div>
   <figure class="tour"><img src="../assets/aegis-1.jpg" alt="AEGIS members in front of a large press at Competition Engineering"><figcaption>Touring Competition Engineering, Inc. in Marne, MI · October 2026</figcaption></figure>
 </div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="sec-head"><span class="mono">04</span><h3 class="title">Leadership</h3></div>
+  <div class="sec-head"><span class="mono">05</span><h3 class="title">Leadership</h3></div>
   <div class="people">
     <div class="person"><span class="mono">Faculty Advisor</span><h4>Dr. Brandon Berg</h4><p>Grand Rapids Community College</p></div>
     <div class="person"><span class="mono">Founder &amp; President</span><h4>Chase Kramer</h4><p>Mechanical and Manufacturing Engineering student at GRCC, transferring to Grand Valley State University for mechanical engineering. Former Team Leader and manufacturing engineering intern at Challenge Manufacturing.</p></div>
@@ -113,7 +170,7 @@
 </div></section>
 
 <section class="join"><div class="wrap">
-  <div class="sec-head"><span class="mono">05</span><h3 class="title">Join or host us</h3></div>
+  <div class="sec-head"><span class="mono">06</span><h3 class="title">Join or host us</h3></div>
   <p>GRCC students: reach out to get involved. Companies: we'd love to visit your facility or work with you on a student project.</p>
   <a class="btn" href="mailto:chase.kramermi@gmail.com">Email AEGIS</a>
   <a class="btn ghost" href="https://www.linkedin.com/in/chase-kramer">LinkedIn</a>
