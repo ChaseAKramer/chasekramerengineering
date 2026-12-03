@@ -22,9 +22,9 @@
 <meta name="twitter:description" content="Mechanical engineering junior at GVSU. Product design projects, SolidWorks drawings, and manufacturing engineering work.">
 <meta name="twitter:image" content="https://chasekramerengineering.com/assets/headshot.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://chasekramerengineering.com/#chase","name":"Chase Kramer","alternateName":"Chase A. Kramer","url":"https://chasekramerengineering.com/","image":"https://chasekramerengineering.com/assets/headshot.jpg","jobTitle":"Mechanical Engineering Student","description":"Mechanical engineering student focused on product design, with production floor and manufacturing engineering internship experience.","address":{"@type":"PostalAddress","addressLocality":"Grand Rapids","addressRegion":"MI","addressCountry":"US"},"affiliation":[{"@type":"CollegeOrUniversity","name":"Grand Valley State University"},{"@type":"CollegeOrUniversity","name":"Grand Rapids Community College"}],"knowsAbout":["Product design","Mechanical engineering","SolidWorks","GD&T","ASME Y14.5","Design for manufacturing","Sheet metal design","Lean manufacturing","3D printing","Plant layout"],"hasCredential":{"@type":"EducationalOccupationalCredential","name":"Certified SOLIDWORKS Associate (CSWA)"},"sameAs":["https://www.linkedin.com/in/chase-kramer"]},{"@type":"WebSite","@id":"https://chasekramerengineering.com/#site","url":"https://chasekramerengineering.com/","name":"Chase Kramer Engineering","author":{"@id":"https://chasekramerengineering.com/#chase"}}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/michroma-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Michroma';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/michroma-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}</style>
 <style>
   :root{
     --ink:#0f1720; --ink-2:#1b2632; --paper:#f4f2ee; --line:#d9d4ca;
@@ -216,7 +216,7 @@
       <a class="btn ghost" href="assets/Chase-Kramer-Portfolio.pdf">Portfolio (PDF)</a>
     </div>
       </div>
-      <img class="headshot" src="assets/headshot.jpg" alt="Chase Kramer">
+      <img class="headshot" fetchpriority="high" src="assets/headshot.webp" alt="Chase Kramer">
     </div>
     <div class="stats">
       <div class="stat"><b>3 yrs</b><span>Team Leader on the production floor</span></div>
@@ -233,7 +233,7 @@
     <div class="projects">
 
       <article class="card feature">
-        <div class="ph stack"><figure><img loading="lazy" src="assets/ball-retainer.jpg" alt="SolidWorks render of the hopper-fed, stepper-driven ball loader for a drawer slide retainer"><figcaption class="mono">Loader · CAD</figcaption></figure><figure><img loading="lazy" src="assets/retainer-print.jpg" alt="3D-printed black ball retainer"><figcaption class="mono">Retainer · printed</figcaption></figure></div>
+        <div class="ph stack"><figure><img loading="lazy" decoding="async" src="assets/ball-retainer.webp" alt="SolidWorks render of the hopper-fed, stepper-driven ball loader for a drawer slide retainer"><figcaption class="mono">Loader · CAD</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/retainer-print.webp" alt="3D-printed black ball retainer"><figcaption class="mono">Retainer · printed</figcaption></figure></div>
         <div class="body">
           <span class="tag mono">Product design · AEGIS · Oct 2026 to present</span>
           <h3>Drawer Slide Ball Retainer &amp; Loader</h3>
@@ -246,11 +246,11 @@
           </dl>
           <div class="chips"><span class="chip">SolidWorks</span><span class="chip">ASME Y14.5</span><span class="chip">Reverse engineering</span><span class="chip">3D printing</span><span class="chip">Mechanism design</span></div>
         </div>
-        <figure class="drawing"><a href="assets/AEGIS-001-Ball-Retainer.pdf"><img loading="lazy" src="assets/retainer-drawing.png" alt="Engineering drawing AEGIS-001, ball retainer, Rev C"></a><figcaption><span class="mono">Drawing AEGIS-001 · Rev C</span><a href="assets/AEGIS-001-Ball-Retainer.pdf">Open full PDF &rarr;</a></figcaption></figure>
+        <figure class="drawing"><a href="assets/AEGIS-001-Ball-Retainer.pdf"><img loading="lazy" decoding="async" src="assets/retainer-drawing.webp" alt="Engineering drawing AEGIS-001, ball retainer, Rev C"></a><figcaption><span class="mono">Drawing AEGIS-001 · Rev C</span><a href="assets/AEGIS-001-Ball-Retainer.pdf">Open full PDF &rarr;</a></figcaption></figure>
       </article>
 
       <article class="card feature">
-        <div class="ph duo"><figure><img loading="lazy" src="assets/challenge-before.jpg" alt="Workstation before redesign"><figcaption class="mono">Before</figcaption></figure><figure><img loading="lazy" src="assets/challenge-after.jpg" alt="Workstation after redesign with hoppers and tilt decks"><figcaption class="mono">After</figcaption></figure></div>
+        <div class="ph duo"><figure><img loading="lazy" decoding="async" src="assets/challenge-before.webp" alt="Workstation before redesign"><figcaption class="mono">Before</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/challenge-after.webp" alt="Workstation after redesign with hoppers and tilt decks"><figcaption class="mono">After</figcaption></figure></div>
         <div class="body">
           <span class="tag mono">Challenge Manufacturing · 2025</span>
           <h3>Assembly Workstation Redesign</h3>
@@ -265,7 +265,7 @@
       </article>
 
       <article class="card">
-        <div class="ph"><img loading="lazy" src="assets/handrail.jpg" alt="Yellow steel handrail installed on shipping dock stairs"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="assets/handrail.webp" alt="Yellow steel handrail installed on shipping dock stairs"></div>
         <div class="body">
           <span class="tag mono">Knape &amp; Vogt · 2026</span>
           <h3>Shipping Dock Handrail Replacement</h3>
@@ -304,7 +304,7 @@
       </article>
 
       <article class="card">
-        <div class="ph contain"><img loading="lazy" src="assets/power-supply.jpg" alt="Exploded SolidWorks model of a sheet metal power supply enclosure with fan and connector"></div>
+        <div class="ph contain"><img loading="lazy" decoding="async" src="assets/power-supply.webp" alt="Exploded SolidWorks model of a sheet metal power supply enclosure with fan and connector"></div>
         <div class="body">
           <span class="tag mono">Personal project · GRCC</span>
           <h3>Sheet Metal Power Supply Case</h3>
@@ -314,7 +314,7 @@
       </article>
 
       <article class="card">
-        <div class="ph"><img loading="lazy" src="assets/steam-engine.jpg" alt="SolidWorks assembly of a model steam engine"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="assets/steam-engine.webp" alt="SolidWorks assembly of a model steam engine"></div>
         <div class="body">
           <span class="tag mono">SolidWorks course · GRCC</span>
           <h3>Elmer Verburg&rsquo;s #43 Model Steam Engine</h3>
@@ -324,7 +324,7 @@
       </article>
 
       <article class="card">
-        <div class="ph"><img loading="lazy" src="assets/basement-wall.jpg" alt="Basement bedroom wall during framing and after finishing"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="assets/basement-wall.webp" alt="Basement bedroom wall during framing and after finishing"></div>
         <div class="body">
           <span class="tag mono">Personal project</span>
           <h3>Basement Bedroom Wall</h3>
@@ -338,9 +338,9 @@
           <span class="tag mono">SolidWorks course · GRCC</span>
           <h3>Surface &amp; Multibody Modeling</h3>
           <div class="course-grid">
-            <figure><img loading="lazy" src="assets/tube-chair.jpg" alt="Tubular chair frame model"><figcaption><b>.075&Prime; Tube Chair</b>3D-sketched frame path with angled reference planes and thin-feature sweeps, no weldments menu.</figcaption></figure>
-            <figure><img loading="lazy" src="assets/baseball.jpg" alt="Baseball model with seam curve"><figcaption><b>Baseball</b>Projected curves onto a revolved sphere, joined them into a composite curve, and swept the seam.</figcaption></figure>
-            <figure><img loading="lazy" src="assets/basket.jpg" alt="Woven basket model"><figcaption><b>Woven Basket</b>Patterned thin bodies through an oval body, then used Combine (subtract) to cut the weave.</figcaption></figure>
+            <figure><img loading="lazy" decoding="async" src="assets/tube-chair.webp" alt="Tubular chair frame model"><figcaption><b>.075&Prime; Tube Chair</b>3D-sketched frame path with angled reference planes and thin-feature sweeps, no weldments menu.</figcaption></figure>
+            <figure><img loading="lazy" decoding="async" src="assets/baseball.webp" alt="Baseball model with seam curve"><figcaption><b>Baseball</b>Projected curves onto a revolved sphere, joined them into a composite curve, and swept the seam.</figcaption></figure>
+            <figure><img loading="lazy" decoding="async" src="assets/basket.webp" alt="Woven basket model"><figcaption><b>Woven Basket</b>Patterned thin bodies through an oval body, then used Combine (subtract) to cut the weave.</figcaption></figure>
           </div>
         </div>
       </article>
@@ -433,7 +433,7 @@
           <div><b>B.S. Mechanical Engineering</b><small>Grand Valley State University · transferring Winter 2027</small></div>
           <div><b>A.S. Engineering</b><small>Grand Rapids Community College · expected May 2027 · GPA 3.97</small></div>
         </div>
-        <figure class="team"><img loading="lazy" src="assets/kv-team.jpg" alt="Chase with the Knape &amp; Vogt engineering team"><figcaption>With the Knape &amp; Vogt engineering team, summer 2026</figcaption></figure>
+        <figure class="team"><img loading="lazy" decoding="async" src="assets/kv-team.webp" alt="Chase with the Knape &amp; Vogt engineering team"><figcaption>With the Knape &amp; Vogt engineering team, summer 2026</figcaption></figure>
       </div>
       <div class="skills">
         <div><h3>Product Design</h3><div class="chips"><span class="chip">SolidWorks (CSWA)</span><span class="chip">Fusion 360</span><span class="chip">GD&amp;T / ASME Y14.5</span><span class="chip">DFM</span><span class="chip">Reverse engineering</span><span class="chip">Prototyping / 3D printing</span><span class="chip">Tolerance analysis</span><span class="chip">Technical drawings</span><span class="chip">AutoCAD</span><span class="chip">DraftSight</span></div></div>
@@ -460,7 +460,7 @@
     <div class="lead-cards">
       <article class="card">
         <div class="body">
-          <img loading="lazy" src="assets/aegis-mark.png" alt="AEGIS logo" style="height:46px;width:auto;display:block;margin-bottom:16px">
+          <img loading="lazy" decoding="async" src="assets/aegis-mark.webp" alt="AEGIS logo" style="height:46px;width:auto;display:block;margin-bottom:16px">
           <span class="tag mono">Founder &amp; President</span>
           <h3>AEGIS Engineering Society, GRCC</h3>
           <p>Founded the Applied Engineering and Guided Innovation Society to connect community college engineering students with industry through hands-on projects and plant tours.</p>
